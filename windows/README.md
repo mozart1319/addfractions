@@ -1,0 +1,1 @@
+This folder holds the WebView2 host and MSIX build script for Moza Adding Fractions. The manifest identity is aligned to the reserved identity MozaCreator.MozaAddingFractions (Moza Adding Fractions). Build with .github/workflows/build-msix.yml (workflow_dispatch) on a Windows runner.
